@@ -368,27 +368,27 @@ python app.py
 
 **GET Movie by ID — GET /movies/1**
 
-![Фильм по ID](screen/two.PNG)
+![Фильм по ID](screen/two.png)
 
 **GET Movie Actors — GET /movies/1/actors**
 
-![Актёры фильма](screen/three.PNG)
+![Актёры фильма](screen/three.png)
 
 **GET Movies by Genre — GET /genres/Фантастика/movies**
 
-![Фильмы по жанру](screen/four.PNG)
+![Фильмы по жанру](screen/four.png)
 
 **Ошибка 404 — GET /movies/999**
 
-![404 фильм](screen/six.PNG)
+![404 фильм](screen/six.png)
 
 **Ошибка 400 (ID не число) — GET /movies/abc**
 
-![400 ID](screen/five.PNG)
+![400 ID](screen/five.png)
 
 **Ошибка 404 (маршрут не найден) — GET /anything-else**
 
-![404 маршрут](screen/seven.PNG)
+![404 маршрут](screen/seven.png)
 
 
 # Проверка через Postman
@@ -410,24 +410,24 @@ python app.py
 
 **Скриншот запроса Get All Movies:**
 
-![GET все фильмы Postman](screen/eight.PNG)
+![GET все фильмы Postman](screen/eight.png)
 
 **Скриншот запроса Get Movie by ID:**
 
-![GET фильм по ID Postman](screen/nine.PNG)
+![GET фильм по ID Postman](screen/nine.png)
 
 **Скриншот запроса Get Movie Actors:**
 
-![GET актёры Postman](screen/ten.PNG)
+![GET актёры Postman](screen/ten.png)
 
 **Скриншот запроса Get Movies by Genre:**
 
-![GET фильмы по жанру Postman](screen/eleven.PNG)
+![GET фильмы по жанру Postman](screen/eleven.png)
 
 
 **Скриншот запроса Get Movie Invalid ID (400):**
 
-![400 ID Postman](screen/twelve.PNG)
+![400 ID Postman](screen/twelve.png)
 
 
 ## Итог проверки через Postman
