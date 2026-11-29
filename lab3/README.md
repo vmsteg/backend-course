@@ -44,15 +44,6 @@
 
 ### Шаг 1. Подготовка проекта
 
-```bash
-mkdir lab3-routing-params
-cd lab3-routing-params
-python -m venv venv
-source venv/bin/activate      # Linux/Mac
-# venv\Scripts\activate       # Windows
-pip install flask
-```
-
 ### Шаг 2. Создание сервера (app.py) — базовый пример
 
 ```python
@@ -377,7 +368,7 @@ python app.py
 
 **GET Movie by ID — GET /movies/1**
 
-![Фильм по ID](screen/two.PNG)
+![Фильм по ID](lab3/screen/two.PNG)
 
 **GET Movie Actors — GET /movies/1/actors**
 
