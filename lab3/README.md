@@ -364,11 +364,11 @@ python app.py
 
 **GET All Movies — GET /movies**
 
-![Все фильмы](screen/one.PNG)
+![Все фильмы](screen/one.png)
 
 **GET Movie by ID — GET /movies/1**
 
-![Фильм по ID](lab3/screen/two.PNG)
+![Фильм по ID](screen/two.PNG)
 
 **GET Movie Actors — GET /movies/1/actors**
 
